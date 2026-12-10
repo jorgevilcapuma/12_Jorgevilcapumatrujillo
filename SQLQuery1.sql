@@ -113,11 +113,6 @@ CREATE TABLE Order_Detail (
     CONSTRAINT detalle_pedido_pk PRIMARY KEY (id_detail)
 );
 GO
-
- Script de Restricciones 
-Revisa completo el script te envìe las restricciones 
-
-
 -- ============================================================
 -- SCRIPT DE RESTRICCIONES
 -- ============================================================
